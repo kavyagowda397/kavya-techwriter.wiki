@@ -8,7 +8,7 @@ https://github.com/kavyagowda397/kavya-techwriter/
 
 |col1 |col2 |
 
-|---|---|
+--- | ---| --- |
 
 |col1text | col2text|
 
