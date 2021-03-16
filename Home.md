@@ -1,20 +1,18 @@
-Welcome to the kavya-techwriter wiki!
-https://github.com/kavyagowda397/kavya-techwriter/
+
+# My First document 
+## creating software documentation
+
+### Table of contents 
+
+|Column 1| Coulmn 2|
+--- | --- |
+
+|content name| Context|
+--- | --- |
+*Definiton     |     What is software?
+*Concepts      |     How to write SDLC?
+*Task          |     What's your role?
+*References     |      Link tyeps
 
 
 
-### my first tech document 
-
-
-|col1 |col2 |
-
---- | ---| --- |
-
-|col1text | col2text|
-
-![.net image](https://github.com/kavyagowda397/kavya-techwriter/blob/main/.net%20image.jpg)
-
-
-
-
-[kavyagowda397@gmail.com](my mail )
