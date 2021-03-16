@@ -12,7 +12,8 @@
 *Definiton     |     What is software?
 *Concepts      |     How to write SDLC?
 *Task          |     What's your role?
-*References     |      Link tyeps
+*References     |      Link types
 
 
+![](https://github.com/kavyagowda397/kavya-techwriter/delete/main/.net%20image.jpg?
 
